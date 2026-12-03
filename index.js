@@ -1,5 +1,5 @@
 //! Session 1
-const fs = require("node:fs");
+// const fs = require("node:fs");
 
 // read file
 
@@ -92,36 +92,100 @@ const fs = require("node:fs");
 
 //! Session 3
 
-const crypto = require("node:crypto");
-process.env.UV_THREADPOOL_SIZE = 10
+// const crypto = require("node:crypto");
+// process.env.UV_THREADPOOL_SIZE = 10; // 1024 this is the MAX
 
-const start = performance.now();
+// const start = performance.now();
 
+// CUP Task
 
-crypto.pbkdf2("secret", "salt", 1000, 64, "sha512", () => {
-  console.log("End of P ms", performance.now() - start);
-});
-crypto.pbkdf2("secret", "salt", 1000, 64, "sha512", () => {
-  console.log("End of P ms", performance.now() - start);
-});
-crypto.pbkdf2("secret", "salt", 1000, 64, "sha512", () => {
-  console.log("End of P ms", performance.now() - start);
-});
-crypto.pbkdf2("secret", "salt", 1000, 64, "sha512", () => {
-  console.log("End of P ms", performance.now() - start);
-});
-crypto.pbkdf2("secret", "salt", 1000, 64, "sha512", () => {
-  console.log("End of P ms", performance.now() - start);
-});
-crypto.pbkdf2("secret", "salt", 1000, 64, "sha512", () => {
-  console.log("End of P ms", performance.now() - start);
-});
-crypto.pbkdf2("secret", "salt", 1000, 64, "sha512", () => {
-  console.log("End of P ms", performance.now() - start);
-});
-crypto.pbkdf2("secret", "salt", 1000, 64, "sha512", () => {
-  console.log("End of P ms", performance.now() - start);
-});
-crypto.pbkdf2("secret", "salt", 1000, 64, "sha512", () => {
-  console.log("End of P ms", performance.now() - start);
-});
+// crypto.pbkdf2("secret", "salt", 1000, 64, "sha512", () => {
+//   console.log("End of P ms", performance.now() - start);
+// });
+// crypto.pbkdf2("secret", "salt", 1000, 64, "sha512", () => {
+//   console.log("End of P ms", performance.now() - start);
+// });
+// crypto.pbkdf2("secret", "salt", 1000, 64, "sha512", () => {
+//   console.log("End of P ms", performance.now() - start);
+// });
+// crypto.pbkdf2("secret", "salt", 1000, 64, "sha512", () => {
+//   console.log("End of P ms", performance.now() - start);
+// });
+// crypto.pbkdf2("secret", "salt", 1000, 64, "sha512", () => {
+//   console.log("End of P ms", performance.now() - start);
+// });
+// crypto.pbkdf2("secret", "salt", 1000, 64, "sha512", () => {
+//   console.log("End of P ms", performance.now() - start);
+// });
+// crypto.pbkdf2("secret", "salt", 1000, 64, "sha512", () => {
+//   console.log("End of P ms", performance.now() - start);
+// });
+// crypto.pbkdf2("secret", "salt", 1000, 64, "sha512", () => {
+//   console.log("End of P ms", performance.now() - start);
+// });
+// crypto.pbkdf2("secret", "salt", 1000, 64, "sha512", () => {
+//   console.log("End of P ms", performance.now() - start);
+// });
+
+// Network Task
+
+// fetch("https://dummyjson.com/products").then(() => {
+//   console.log("End of Request ms", performance.now() - start);
+// });
+// fetch("https://dummyjson.com/products").then(() => {
+//   console.log("End of Request ms", performance.now() - start);
+// });
+// fetch("https://dummyjson.com/products").then(() => {
+//   console.log("End of Request ms", performance.now() - start);
+// });
+// fetch("https://dummyjson.com/products").then(() => {
+//   console.log("End of Request ms", performance.now() - start);
+// });
+
+// HTTP
+
+// const http = require("node:http");
+
+// const server = http.createServer((req, res) => {
+//   console.log("Request", req.url);
+
+//   if (req.url == "/") {
+//     res.end("home Page");
+//   } else if (req.url == "/about") {
+//     res.end("About Page");
+//   } else {
+//     res.end("Not Found Page");
+//   }
+
+// });
+
+// server.listen(3001, () => {
+//   console.log("listening on port 3001");
+// });
+
+//! Session 4
+
+// const http = require("node:http");
+// const fs = require("fs");
+
+// const homePage = fs.readFileSync("./views/index.html", "utf-8");
+// const cssFile = fs.readFileSync("./views/style.css", "utf-8");
+
+// const server = http.createServer((req, res) => {
+//   if (req.url == "/") {
+//     res.write(homePage);
+//   } else if (req.url == "/about") {
+//     res.write("<h1>About Page</h1>");
+//   } else if (req.url == "/style.css") {
+//     res.write(cssFile );
+//   } else {
+//     res.statusCode = 404;
+//     res.write("<h1>Not Found Page</h1>");
+//   }
+
+//   res.end();
+// });
+
+// server.listen(5000, "localhost", () => {
+//   console.log("listening on port: 5000");
+// });
