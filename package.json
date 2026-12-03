@@ -1,17 +1,28 @@
 {
-  "name": "1.-node-js",
+  "name": "1.-node",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon index.js"
+    "dev": "nodemon app.js"
   },
   "author": "Youssef",
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "lodash": "^4.17.21"
+    "express": "^5.2.1",
+    "lodash": "^4.17.21",
+    "morgan": "^1.11.0"
   },
   "devDependencies": {
-    "nodemon": "^3.1.10"
-  }
+    "nodemon": "^3.1.14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YoussefSaeidSaleh/Node-js-Express-js-.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/YoussefSaeidSaleh/Node-js-Express-js-/issues"
+  },
+  "homepage": "https://github.com/YoussefSaeidSaleh/Node-js-Express-js-#readme"
 }
